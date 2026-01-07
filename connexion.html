@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONNEXION UCAD</title>
+    <style>
+        section {
+            width: 50%;
+            border: 1px solid black;
+            margin-left: 25%;
+            border-radius: 5px;
+        }
+        h4 {
+            text-align: center;
+            background-color: lightgray;
+            padding: 20px;
+        }
+
+        #infos {
+            padding: 10px;;
+            background-color: rgb(185, 214, 249);
+            color: rgb(85, 128, 197);
+            margin: 5px;
+            border-radius: 5px;
+        }
+
+        input {
+            width: 90%;
+            margin: 20px;
+            padding: 10px;
+        }
+        input-group {
+            display: flex;
+            align-items: center;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 0 5px rgba(0, 0, 255, 0.3);/* effet d'ombre bleue */
+            background-color: white;
+        }
+
+        .input-group i {
+            margin-right: 10px;
+            color: black;
+        }
+        .input-group input {
+            border: 2px solid black;
+            outline: none;
+            flex: 1;
+            font-size: 16px;
+            background: transparent;
+            box-shadow: 0 0 5px rgba(0, 0, 255, 0.3);
+        }
+           
+  form {
+         padding: 30px;
+        }
+
+        .liens {
+           background-color: #f4f4f4;
+           padding: 12px;
+        }  
+        .btn {
+            margin-left:70%;
+        }
+         button {
+            padding: 6px;
+            color: white;
+            border-radius: 5px;
+        }
+        .mp {
+            background-color: rgb(222, 160, 46);
+            border-color: rgb(231, 178, 78);
+        }
+        .verif {
+            background-color: rgb(90, 139, 217);
+            border-color: rgb(89, 132, 202);
+        }
+        .btn button {
+            background-color: rgb(87, 184, 228);
+            border-color: rgb(152, 190, 247);
+        }
+        .compte  {
+           background-color: rgb(93, 211, 93);
+           border-color: rgb(30, 198, 30);
+        }
+        form {
+         padding: 30px;
+        }
+           
+    </style>
+</head>
+
+    <section>
+    <h4>Espace etudiants</h4>
+    <div id="infos">
+        Veuiller renseigner le nom d'utilisateur et le mot de passe
+    </div> 
+    <form>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+<style>
+        input-group {
+            display: flex;
+            align-items: center;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 0 5px rgba(0, 0, 255, 0.3);/* effet d'ombre bleue */
+            background-color: white;
+        }
+</style>            
+         <div class="input-group">
+            <i class="fas fa-user"></i> <!-- icone d'utilisateur -->
+            <input type="text" name="nom" placeholder="nom d'utilisateur">
+         </div>
+         <div>
+            <i class="fas fa-lock"></i> <!-- icone de cadenas --> 
+            <input type="text" name="mp" placeholder="mot de passe">
+        </div>
+        <div class="btn">
+
+            <button type="submit">Se connecter</button>
+    </div>
+       <div class="liens">
+        <button class="mp"> Mot de passe oublié ?</button>
+        <button class="verif"> verifier autorisation ?</button>
+        <button class="compte"> Créer un compte</button>
+       </div>
+       </section>
+       </body>
+</html>

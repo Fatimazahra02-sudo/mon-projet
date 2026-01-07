@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Création de compte</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .form-box {
+      background: white;
+      padding: 25px;
+      border: 1px solid #ccc;
+      width: 400px;
+      border-radius: 5px;
+    }
+
+    h2 {
+      text-align: center;
+      background: #ddd;
+      padding: 10px;
+      margin-top: 0;
+    }
+
+    .note {
+      color: red;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    form label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    form input, select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .captcha-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 10px 0;
+    }
+
+    .captcha-box img {
+      height: 40px;
+    }
+
+    .regen {
+      background-color: #5bc0de;
+    }
+
+    .buttons button {
+      padding: 10px 20px;
+      margin: 5px;
+      cursor: pointer;
+    }
+
+    .buttons .valider {
+      background-color: #5cb85c;
+      color: white;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .buttons .annuler {
+      background-color: #d9534f;
+      color: white;
+      border: none;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="form-box">
+  <h2>Création de votre compte d'accès</h2>
+  <p class="note">
+    <span>• Tous les champs sont obligatoires</span><br>
+    <span>• Le mot de passe doit contenir 8 caractères minimum avec un mélange de chiffres et de lettres.</span>
+  </p>
+
+  <form>
+    <label>Type d'identifiant :
+      <select>
+        <option>Sélectionnez le type d'identifiant</option>
+      </select>
+    </label>
+
+    <label>Votre Identifiant :
+      <input type="text" placeholder="Votre Identifiant">
+    </label>
+
+    <label>Nom :
+      <input type="text" placeholder="Nom de famille">
+    </label>
+
+    <label>Prénoms :
+      <input type="text" placeholder="Prénoms">
+    </label>
+
+    <label>Mot de passe :
+      <input type="password" placeholder="Créer un mot de passe pour la connexion">
+    </label>
+
+    <label>Confirmation du mot de passe :
+      <input type="password" placeholder="confirmer votre mot de passe">
+    </label>
+
+    <label>E-mail Personnel :
+      <input type="email" placeholder="E-mail personnel">
+    </label>
+
+    <label>Captcha :
+      <input type="text" placeholder="Saisissez les caractères ci-dessous">
+    </label>
+
+    <div class="captcha-box">
+      <button type="button" class="regen">Régénérer</button>
+      <img src="captcha.png" alt="captcha">
+    </div>
+
+    <div class="buttons">
+      <button class="valider">Valider</button>
+      <button class="annuler">Annuler</button>
+    </div>
+  </form>
+</div>
+
+</body>
+</html>
